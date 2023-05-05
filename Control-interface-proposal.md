@@ -5,7 +5,7 @@ Due to the fact that controller support multiple control modes and know limits o
 ## New steering commands:
 
 ### Joystick:
-"j:X1,Y1,X2,Y2"
+* "j:X1,Y1,X2,Y2"
 
 where:
 * X1 - left knob horizontally
@@ -17,13 +17,13 @@ X1,Y1,X2,Y2 should be integer in range [0,1024]. 512 is center, 0 is max left/do
 
 ### Control:
 
-"c:exit" - exit controller, controller will shut down simulation before exit.
+* "c:exit" - exit controller, controller will shut down simulation before exit.
 
 ### Mode:
 
-"m:none" - controller disabled
-"m:angle" - Angle mode, knob control drone angles
-"m:acro" - Acro(bates) mode, knobs control raw throttle, and angular velocities
-"m:pos" - Positional mode, knobs incremetally change ordered XYZ position and yaw (Full stabilization with GPS, not implemented yet!!!)
+* "m:none" - controller disabled
+* "m:angle" - Angle mode, knob control drone angles
+* "m:acro" - Acro(bates) mode, knobs control raw throttle, and angular velocities
+* "m:pos" - Positional mode, knobs incremetally change ordered XYZ position and yaw (Full stabilization with GPS, not implemented yet!!!)
 
 
