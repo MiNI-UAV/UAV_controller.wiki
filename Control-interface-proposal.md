@@ -13,6 +13,8 @@ where:
 * X2 - right knob horizontally
 * Y2 - right knob vertically
 
+For Hotas X X1,Y1,X2,Y2 are 5, 2(inv), 0, 1(inv)
+
 X1,Y1,X2,Y2 should be integer in range [0,1024]. 512 is center, 0 is max left/down, 1024 is max right/up, 10 bit resolution, dead zone is not included.
 
 ### Control:
